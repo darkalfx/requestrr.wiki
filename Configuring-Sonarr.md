@@ -10,9 +10,9 @@ Sonarr can be used as a download client for TV Shows.
 **#1** Select your Sonarr version (most people use version 2 as version 3 is not out yet)
 To find your version go in Sonarr then in System->Status->About 
 
-![radarrversion](https://i.imgur.com/q3fuES1.png)
+![sonarrversion](https://i.imgur.com/q3fuES1.png)
 
-**#2** Open Sonarr in your browser, then go to in Radarr then Settings->General, then copy the API key
+**#2** Open Sonarr in your browser, then go to in Sonarr then Settings->General, then copy the API key
 
 ![copysonarrkey](https://i.imgur.com/xTfK16U.png)
 
