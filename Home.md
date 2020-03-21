@@ -5,8 +5,8 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 - [Installation](https://github.com/darkalfx/requestrr/wiki/Installation)
 - [Connecting the bot to Discord](https://github.com/darkalfx/requestrr/wiki/Connecting-the-bot-to-Discord)
 - [Configuring Ombi](https://github.com/darkalfx/requestrr/wiki/Configuring-Ombi)
-- [Configuring Radarr](https://github.com/darkalfx/requestrr/wiki/Radarr)
-- [Configuring Sonarr](https://github.com/darkalfx/requestrr/wiki/Sonarr)
+- [Configuring Radarr](https://github.com/darkalfx/requestrr/wiki/Configuring-Radarr)
+- [Configuring Sonarr](https://github.com/darkalfx/requestrr/wiki/Configuring-Sonarr)
 
 ## Troubleshooting
 
