@@ -1,9 +1,15 @@
 # Table of Contents:
 
+- [Unraid](https://github.com/darkalfx/requestrr/wiki/Installation#unraid)
 - [Docker](https://github.com/darkalfx/requestrr/wiki/Installation#docker)
 - [Linux](https://github.com/darkalfx/requestrr/wiki/Installation#linux)
 - [Windows](https://github.com/darkalfx/requestrr/wiki/Installation#windows)
 - [macOS](https://github.com/darkalfx/requestrr/wiki/Installation#macos)
+
+## Unraid
+Install the [Unraid Communication Applications Plugin](https://forums.unraid.net/topic/38582-plug-in-community-applications/), then inside the plugin search for Requestrr and then click download.
+
+Sear
 
 ## Docker
 Make sure that you've installed [docker](https://docs.docker.com/install/) on your computer, then install Requestrr via docker by typing the following command:
