@@ -24,7 +24,7 @@ To update Requestrr once it's been installed via docker, type in the following c
     docker rm requestrr
     docker pull darkalfx/requestrr
 
-Then run the docker command shown [here](https://github.com/darkalfx/requestrr/wiki/Installation#docker) to re-install Requestrr.
+Then run the docker command shown in the docker installation section to re-install Requestrr.
 
 ## Windows
 
