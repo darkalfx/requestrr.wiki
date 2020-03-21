@@ -26,7 +26,21 @@ To find your version go in Ombi->Settings->System
 
 Make sure that the base url is **exactly the same** in Requestrr as it is in Ombi.
 
+**#5** Now click on the Test Settings button, it should say that everything is good
+
+![testsettings](https://i.imgur.com/VW3fZbj.png)
+
+If not, then the error message will tell you what to do.
+
+**#6** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+
+![savechanges](https://i.imgur.com/gkDLNs7.png)
+
+That's it, the bot should now be correctly connected to Ombi!
+
 ## Configuring Permissions
+
+### Default Api User
 
 Requestrr supports per user permission and roles coming from Ombi, this means that you can link all of your discord users to Ombi users in order to manage your quotas/roles/etc in Ombi, and the bot will respect those settings.
 
