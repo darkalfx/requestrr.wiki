@@ -1,4 +1,4 @@
-Greetings and thank you for choosing Requestrr, below you find the documentation on how to get started and troubleshoot if you encounter any issues.
+Thank you for choosing Requestrr, below you find the documentation on how to get started and troubleshoot if you encounter any issues.
 
 ### Getting Started
 
