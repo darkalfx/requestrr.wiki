@@ -13,4 +13,5 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 - Common issues and how to fix them
 - Where are the logs?
 
+
 If you require further assistance, don't hesitate to join our [discord](https://discord.gg/ATCM64M), we're always happy to help.
