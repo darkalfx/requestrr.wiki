@@ -25,3 +25,5 @@ To find your version go in Ombi->Settings->System
 ![ombibaseurl](https://i.imgur.com/qbwJoi2.png)
 
 Make sure that the base url is **exactly the same** in Requestrr as it is in Ombi.
+
+## Configuring Permissions
