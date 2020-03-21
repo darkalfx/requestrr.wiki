@@ -1,6 +1,6 @@
 ### Getting Started
 
-- Installation
+- [Installation](https://github.com/darkalfx/requestrr/wiki/Installation)
 - Connecting the bot to Discord
 - Configuring Ombi
 - Configuring Radarr
