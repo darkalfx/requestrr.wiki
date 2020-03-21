@@ -30,6 +30,8 @@ To find your version go in Ombi->Settings->System
 
 Make sure that the base url is **exactly the same** in Requestrr as it is in Ombi.
 
+![rebaseurl](https://i.imgur.com/8Lp9VLJ.png)
+
 **#6** Now click on the Test Settings button, it should say that everything is good
 
 ![testsettings](https://i.imgur.com/VW3fZbj.png)
