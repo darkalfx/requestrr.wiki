@@ -10,7 +10,7 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 
 ## Troubleshooting
 
-- Where are the logs?
+- [Where are the logs?](https://github.com/darkalfx/requestrr/wiki/Where-are-the-logs%3F)
 
 
 If you require further assistance, don't hesitate to join our [discord](https://discord.gg/ATCM64M), we're always happy to help.
