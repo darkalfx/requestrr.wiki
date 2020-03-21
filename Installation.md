@@ -1,13 +1,12 @@
-* Table of Contents:
+# Table of Contents:
 
 - [Docker](https://github.com/darkalfx/requestrr/wiki/Installation#docker)
 - Linux
 - Windows
 - macOS
 
-### Docker
+## Docker
 Make sure that you've installed [docker](https://docs.docker.com/install/) on your computer, then install Requestrr via docker by typing the following command:
-
 
     docker run --name requestrr \
     -p 5060:5060 \
@@ -17,7 +16,17 @@ Make sure that you've installed [docker](https://docs.docker.com/install/) on yo
 
 Make sure to replace the **path to config** by the path on your computer where you wish to store Requestrr's configuration, failure to do this will result in a **loss of all settings** whenever you will update Requestrr.
 
-### Windows
+### Updating via Docker
+
+To update Requestrr once it's been installed via docker, type in the following commands: (Might need to add _sudo_ for unix based OSes)
+
+    docker kill requestrr
+    docker rm requestrr
+    docker pull darkalfx/requestrr
+
+Then run the docker command shown [here](https://github.com/darkalfx/requestrr/wiki/Installation#docker) to re-install Requestrr.
+
+##Windows
 
     Download the latest version of Sonarr from https://sonarr.tv
 
