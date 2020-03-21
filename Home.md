@@ -1,6 +1,6 @@
 Thank you for choosing Requestrr, below you find the documentation on how to get started and troubleshoot if you encounter any issues.
 
-### Getting Started
+## Getting Started
 
 - [Installation](https://github.com/darkalfx/requestrr/wiki/Installation)
 - Connecting the bot to Discord
@@ -8,7 +8,7 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 - Configuring Radarr
 - Configuring Sonarr
 
-### Troubleshooting
+## Troubleshooting
 
 - Common issues and how to fix them
 - Where are the logs?
