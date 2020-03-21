@@ -12,9 +12,9 @@
 
 ![clientid](https://i.imgur.com/cOJc3ye.png)
 
-**#5** Then paste it in Requestrr here (you can use the paste button):
+**#5** Then paste it in Requestrr here:
 
-![copyclientid](https://i.imgur.com/70EnYZo.png)
+![copyclientid](https://i.imgur.com/Q3rtU8X.png)
 
 **#6** Now go back in the developer portal and create a bot for the application
 
@@ -24,9 +24,9 @@
 
 ![copybottoken](https://i.imgur.com/feHdb5f.png)
 
-**#8** Then paste it in Requestrr here (you can use the paste button):
+**#8** Then paste it in Requestrr here:
 
-![pastebottoken](https://i.imgur.com/9QkB66i.png)
+![pastebottoken](https://i.imgur.com/2SfYbwz.png)
 
 **#9** Now click on the Test Settings button, it should say that everything is good
 
