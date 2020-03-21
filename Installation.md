@@ -2,7 +2,7 @@
 
 - [Docker](https://github.com/darkalfx/requestrr/wiki/Installation#docker)
 - Linux
-- Windows
+- [Windows](https://github.com/darkalfx/requestrr/wiki/Installation#windows)
 - macOS
 
 ## Docker
@@ -26,7 +26,7 @@ To update Requestrr once it's been installed via docker, type in the following c
 
 Then run the docker command shown [here](https://github.com/darkalfx/requestrr/wiki/Installation#docker) to re-install Requestrr.
 
-##Windows
+## Windows
 
     Download the latest version of Sonarr from https://sonarr.tv
 
