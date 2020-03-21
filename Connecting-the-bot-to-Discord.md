@@ -45,7 +45,7 @@ If not, then the error message will tell you what to do.
 **#12** Now copy the URL that you got from the button in your browser's URL bar.
 
 If the button doesn't work, you can manually make the link yourself:
-https://discordapp.com/oauth2/authorize?&client_id=**YOURCLIENTID**&scope=bot&permissions=522304
+https://discordapp.com/oauth2/authorize?&client_id=YOURCLIENTID&scope=bot&permissions=522304
 
 Simply replace **YOURCLIENTID** by the client id we made earlier.
 
