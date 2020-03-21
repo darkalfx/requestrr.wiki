@@ -16,7 +16,7 @@ Make sure that you've installed [docker](https://docs.docker.com/install/) on yo
 
 Make sure to replace the **path to config** by the path on your computer where you wish to store Requestrr's configuration, failure to do this will result in a **loss of all settings** whenever you will update Requestrr.
 
-### Updating via Docker
+### Updating for Docker
 
 To update Requestrr once it's been installed via docker, type in the following commands: (Might need to add _sudo_ for unix based OSes)
 
@@ -28,11 +28,9 @@ Then run the docker command shown in the docker installation section to re-insta
 
 ## Windows
 
-    Download the latest version of Sonarr from https://sonarr.tv
+Download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases).
+Extract the zip file into your target directory then run Requestrr.WebApi.exe to start the bot.
 
-    Extract the zip file into your target directory. Use a folder that Sonarr process would have write access to (DO NOT use C:\Program Files or C:\Program Files (x86))
-    Run NzbDrone.exe once as administrator to register the port and URL with Windows (Required for remote access)1
-    Manually start Sonarr by running Nzbdrone.exe or ServiceInstall.exe to install Sonarr as a Windows service.
-    Open http://localhost:8989 in your browser
+### Updating for windows
 
-1 The port will be opened on the firewall (if enabled) for the private profile only, if you're connected to a domain or a public network the port will not be opened automatically, but can be done so manually.
+Make sure that you have stopped Requestrr then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks for overwrite files choose to overwrite all files (you will not close any settings), then start Requestrr again.
