@@ -8,6 +8,9 @@ Ombi can be used as a download client for both Movies and TV Shows.
 ## Connecting Requestrr to Ombi
 
 **#1** Select your Ombi version (most people use version 3 as version 4 is not out yet)
+To find your version go in Ombi->Settings->System
+
+![ombiversion](https://i.imgur.com/JWPbWfD.png)
 
 **#2** Open Ombi in your browser, then login and go to Settings and then Ombi, then copy the API key
 
