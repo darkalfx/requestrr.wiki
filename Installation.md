@@ -9,6 +9,10 @@
 ## Unraid
 Install the [Unraid Communication Applications Plugin](https://forums.unraid.net/topic/38582-plug-in-community-applications/), then inside the plugin search for Requestrr and then click download.
 
+### Updating for Unraid
+Unraid should automatically detect that updates are available and present you with an update button to click on.
+Some users have reported that sometimes it takes a while for Unraid to realize that's an update, apparently restarting Unraid fixes it.
+
 ## Docker
 Make sure that you've installed [docker](https://docs.docker.com/install/) on your computer, then install Requestrr via docker by typing the following command:
 
