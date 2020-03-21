@@ -31,6 +31,6 @@ Then run the docker command shown in the docker installation section to re-insta
 Download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases).
 Extract the zip file into your target directory then run Requestrr.WebApi.exe to start the bot.
 
-### Updating for windows
+### Updating for Windows
 
 Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not close any settings) then start Requestrr again.
