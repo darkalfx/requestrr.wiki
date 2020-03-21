@@ -16,9 +16,9 @@ To find your version go in Ombi->Settings->System
 
 ![copyombikey](https://i.imgur.com/E8K0Bag.png)
 
-**#3** Then in Requestrr, paste the api key in the api key field (you can use the paste button).
+**#3** Then in Requestrr, paste the api key in the api key field.
 
-![pasteapikey](https://i.imgur.com/Ue5Bpve.png)
+![pasteapikey](https://i.imgur.com/gQ9RNeb.png)
 
 **#4** Enter the host or IP address for Ombi (without the http://)
 
