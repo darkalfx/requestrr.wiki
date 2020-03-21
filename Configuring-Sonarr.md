@@ -10,7 +10,7 @@ Sonarr can be used as a download client for TV Shows.
 **#1** Select your Sonarr version (most people use version 2 as version 3 is not out yet)
 To find your version go in Sonarr then in System->Status->About 
 
-![sonarrversion](https://i.imgur.com/q3fuES1.png)
+![sonarrversion](https://i.imgur.com/iajIbKT.png)
 
 **#2** Open Sonarr in your browser, then go to in Sonarr then Settings->General, then copy the API key
 
@@ -26,11 +26,11 @@ To find your version go in Sonarr then in System->Status->About
 
 **#5** Enter the base URL configured in Sonarr, this is found in Sonarr in Settings->General
 
-![sonarrbaseurl](https://i.imgur.com/9icIcp9.png)
+![sonarrbaseurl](https://i.imgur.com/RHJlKYs.png)
 
 Make sure that the base url is **exactly the same** in Requestrr as it is in Sonarr.
 
-![rebaseurl](https://i.imgur.com/Ecmjxt3.png)
+![rebaseurl](https://i.imgur.com/y5qMOvW.png)
 
 **#6** Now click on the Test Settings button, it should say that everything is good
 
