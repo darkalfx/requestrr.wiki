@@ -20,19 +20,23 @@ To find your version go in Ombi->Settings->System
 
 ![pasteapikey](https://i.imgur.com/7IjB5FJ.png)
 
-**#4** Enter the base URL configured in Ombi, this is found in Settings->Ombi (in Ombi)
+**#4** Enter the host or IP address for Ombi (without the http://)
+
+![ombihostname](https://i.imgur.com/kHZjV1x.png)
+
+**#5** Enter the base URL configured in Ombi, this is found in Settings->Ombi (in Ombi)
 
 ![ombibaseurl](https://i.imgur.com/qbwJoi2.png)
 
 Make sure that the base url is **exactly the same** in Requestrr as it is in Ombi.
 
-**#5** Now click on the Test Settings button, it should say that everything is good
+**#6** Now click on the Test Settings button, it should say that everything is good
 
 ![testsettings](https://i.imgur.com/VW3fZbj.png)
 
 If not, then the error message will tell you what to do.
 
-**#6** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+**#7** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
 ![savechanges](https://i.imgur.com/gkDLNs7.png)
 
