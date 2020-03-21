@@ -27,3 +27,34 @@
 **#8** Then paste it in Requestrr here (you can use the paste button):
 
 ![pastebottoken](https://i.imgur.com/yeCnyX9.png)
+
+**#9** Now click on the Test Settings button, it should say that everything is good
+
+![testsettings](https://i.imgur.com/JOHNBnx.png)
+
+If not, then the error message will tell you what to do.
+
+**#10** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+
+![savechanges](https://i.imgur.com/ERnH7Qf.png)
+
+**#11** Now click on the Copy Invite Link button
+
+![copyinvitelink](https://i.imgur.com/xLQ99oh.png)
+
+**#12** Now copy the URL that you got from the button in your browser's URL bar.
+
+If the button doesn't work, you can manually make the link yourself:
+https://discordapp.com/oauth2/authorize?&client_id=**YOURCLIENTID**&scope=bot&permissions=522304
+
+Simply replace **YOURCLIENTID** by the client id we made earlier.
+
+**#13** You'll end up here, simply choose the server in which you want to invite the bot:
+
+![invitebot](https://i.imgur.com/VFl0wva.png)
+
+**#14** Now that the bot has joined your server, it's time to test the bot.
+
+Type **!ping** in the chat and the bot should response **!pong**
+
+You're now ready to go back to the web portal and do the rest of the configuration in the Tv Shows and Movies pages.
