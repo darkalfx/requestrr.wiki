@@ -10,7 +10,6 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 
 ## Troubleshooting
 
-- Common issues and how to fix them
 - Where are the logs?
 
 
