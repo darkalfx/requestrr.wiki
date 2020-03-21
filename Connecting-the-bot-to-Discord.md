@@ -55,6 +55,6 @@ Simply replace **YOURCLIENTID** by the client id we made earlier.
 
 **#14** Now that the bot has joined your server, it's time to test the bot.
 
-Type **!ping** in the chat and the bot should response **!pong**
+Type **!ping** in the chat and the bot should reply **!pong**
 
 You're now ready to go back to the web portal and do the rest of the configuration in the Tv Shows and Movies pages.
