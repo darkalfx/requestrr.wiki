@@ -16,9 +16,9 @@ To find your version go in Radarr then in System->Status->About
 
 ![copyradarrkey](https://i.imgur.com/xTfK16U.png)
 
-**#3** Then in Requestrr, paste the api key in the api key field (you can use the paste button).
+**#3** Then in Requestrr, paste the api key in the api key field.
 
-![pasteapikey](https://i.imgur.com/Ue5Bpve.png)
+![pasteapikey](https://i.imgur.com/BzivMFK.png)
 
 **#4** Enter the host or IP address for Radarr (without the http://)
 
