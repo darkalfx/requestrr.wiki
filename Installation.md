@@ -33,4 +33,4 @@ Extract the zip file into your target directory then run Requestrr.WebApi.exe to
 
 ### Updating for windows
 
-Make sure that you have stopped Requestrr then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks for overwrite files choose to overwrite all files (you will not close any settings), then start Requestrr again.
+Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not close any settings) then start Requestrr again.
