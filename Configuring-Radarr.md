@@ -38,7 +38,13 @@ Make sure that the base url is **exactly the same** in Requestrr as it is in Rad
 
 If not, then the error message will tell you what to do.
 
-**#7** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+**#7** Then click on all of the load buttons to load all of the different options from Radarr
+
+![loadoptions](https://i.imgur.com/9OG0skV.png)
+
+Then select the options that you want
+
+**#8** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
 ![savechanges](https://i.imgur.com/gkDLNs7.png)
 
