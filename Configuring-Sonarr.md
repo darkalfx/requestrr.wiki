@@ -40,7 +40,7 @@ If not, then the error message will tell you what to do.
 
 **#7** Then click on all of the load buttons to load all of the different options from Sonarr
 
-![loadoptions](https://i.imgur.com/9OG0skV.png)
+![loadoptions](https://i.imgur.com/xSIq3yk.png)
 
 Then select the options that you want
 
