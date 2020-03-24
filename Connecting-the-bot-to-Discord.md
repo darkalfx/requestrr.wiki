@@ -1,59 +1,59 @@
-**#1** Open [http://localhost:4545](http://localhost4545) in your browser to access the web portal then login.
+### **#1** Open [http://localhost:4545](http://localhost4545) in your browser to access the web portal then login.
 
-**#2** Then go in the Chat Clients page:
+### **#2** Then go in the Chat Clients page:
 
 ![chatclients](https://i.imgur.com/3rU6Aqr.png)
 
-**#3** Once you're there you'll need to go to the [Discord Developer Portal](https://discordapp.com/developers/applications), once you've logged in, create an application:
+### **#3** Once you're there you'll need to go to the [Discord Developer Portal](https://discordapp.com/developers/applications), once you've logged in, create an application:
 
 ![newapplication](https://i.imgur.com/teL01H9.png)
 
-**#4** Now copy the client Id found here:
+### **#4** Now copy the client Id found here:
 
 ![clientid](https://i.imgur.com/cOJc3ye.png)
 
-**#5** Then paste it in Requestrr here:
+### **#5** Then paste it in Requestrr here:
 
 ![copyclientid](https://i.imgur.com/Q3rtU8X.png)
 
-**#6** Now go back in the developer portal and create a bot for the application
+### **#6** Now go back in the developer portal and create a bot for the application
 
 ![createbot](https://i.imgur.com/OesI0Kv.png)
 
-**#7** Now copy the bot token
+### **#7** Now copy the bot token
 
 ![copybottoken](https://i.imgur.com/feHdb5f.png)
 
-**#8** Then paste it in Requestrr here:
+### **#8** Then paste it in Requestrr here:
 
 ![pastebottoken](https://i.imgur.com/2SfYbwz.png)
 
-**#9** Now click on the Test Settings button, it should say that everything is good
+### **#9** Now click on the Test Settings button, it should say that everything is good
 
 ![testsettings](https://i.imgur.com/JOHNBnx.png)
 
 If not, then the error message will tell you what to do.
 
-**#10** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+### **#10** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
 ![savechanges](https://i.imgur.com/ERnH7Qf.png)
 
-**#11** Now click on the Copy Invite Link button
+### **#11** Now click on the Copy Invite Link button
 
 ![copyinvitelink](https://i.imgur.com/xLQ99oh.png)
 
-**#12** Now copy the URL that you got from the button in your browser's URL bar.
+### **#12** Now copy the URL that you got from the button in your browser's URL bar.
 
 If the button doesn't work, you can manually make the link yourself:
 https://discordapp.com/oauth2/authorize?&client_id=YOURCLIENTID&scope=bot&permissions=522304
 
 Simply replace **YOURCLIENTID** by the client id we made earlier.
 
-**#13** You'll end up here, simply choose the server in which you want to invite the bot:
+### **#13** You'll end up here, simply choose the server in which you want to invite the bot:
 
 ![invitebot](https://i.imgur.com/VFl0wva.png)
 
-**#14** Now that the bot has joined your server, it's time to test the bot.
+### **#14** Now that the bot has joined your server, it's time to test the bot.
 
 Type **!ping** in the chat and the bot should reply **!pong**
 
