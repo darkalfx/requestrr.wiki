@@ -7,24 +7,24 @@ Ombi can be used as a download client for both Movies and TV Shows.
 
 ## Connecting Requestrr to Ombi
 
-**#1** Select your Ombi version (most people use version 3 as version 4 is not out yet)
+### **#1** Select your Ombi version (most people use version 3 as version 4 is not out yet)
 To find your version go in Ombi->Settings->System
 
 ![ombiversion](https://i.imgur.com/JWPbWfD.png)
 
-**#2** Open Ombi in your browser, then login and go to Settings and then Ombi, then copy the API key
+### **#2** Open Ombi in your browser, then login and go to Settings and then Ombi, then copy the API key
 
 ![copyombikey](https://i.imgur.com/E8K0Bag.png)
 
-**#3** Then in Requestrr, paste the api key in the api key field.
+### **#3** Then in Requestrr, paste the api key in the api key field.
 
 ![pasteapikey](https://i.imgur.com/gQ9RNeb.png)
 
-**#4** Enter the host or IP address for Ombi (without the http://)
+### **#4** Enter the host or IP address for Ombi (without the http://)
 
 ![ombihostname](https://i.imgur.com/kHZjV1x.png)
 
-**#5** Enter the base URL configured in Ombi, this is found in Settings->Ombi (in Ombi)
+### **#5** Enter the base URL configured in Ombi, this is found in Settings->Ombi (in Ombi)
 
 ![ombibaseurl](https://i.imgur.com/qbwJoi2.png)
 
@@ -32,13 +32,13 @@ Make sure that the base url is **exactly the same** in Requestrr as it is in Omb
 
 ![rebaseurl](https://i.imgur.com/8Lp9VLJ.png)
 
-**#6** Now click on the Test Settings button, it should say that everything is good
+### **#6** Now click on the Test Settings button, it should say that everything is good
 
 ![testsettings](https://i.imgur.com/VW3fZbj.png)
 
 If not, then the error message will tell you what to do.
 
-**#7** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+### **#7** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
 ![savechanges](https://i.imgur.com/gkDLNs7.png)
 
