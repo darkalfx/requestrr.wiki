@@ -7,24 +7,24 @@ Radarr can be used as a download client for Movies.
 
 ## Connecting Requestrr to Radarr
 
-**#1** Select your Radarr version (most people use version 2 as version 3 is not out yet)
+### **#1** Select your Radarr version (most people use version 2 as version 3 is not out yet)
 To find your version go in Radarr then in System->Status->About 
 
 ![radarrversion](https://i.imgur.com/q3fuES1.png)
 
-**#2** Open Radarr in your browser, then go to in Radarr then Settings->General, then copy the API key
+### **#2** Open Radarr in your browser, then go to in Radarr then Settings->General, then copy the API key
 
 ![copyradarrkey](https://i.imgur.com/xTfK16U.png)
 
-**#3** Then in Requestrr, paste the api key in the api key field.
+### **#3** Then in Requestrr, paste the api key in the api key field.
 
 ![pasteapikey](https://i.imgur.com/BzivMFK.png)
 
-**#4** Enter the host or IP address for Radarr (without the http://)
+### **#4** Enter the host or IP address for Radarr (without the http://)
 
 ![radarrhostname](https://i.imgur.com/kHZjV1x.png)
 
-**#5** Enter the base URL configured in Radarr, this is found in Radarr in Settings->General
+### **#5** Enter the base URL configured in Radarr, this is found in Radarr in Settings->General
 
 ![radarrbaseurl](https://i.imgur.com/9icIcp9.png)
 
@@ -32,19 +32,19 @@ Make sure that the base url is **exactly the same** in Requestrr as it is in Rad
 
 ![rebaseurl](https://i.imgur.com/Ecmjxt3.png)
 
-**#6** Now click on the Test Settings button, it should say that everything is good
+### **#6** Now click on the Test Settings button, it should say that everything is good
 
 ![testsettings](https://i.imgur.com/VW3fZbj.png)
 
 If not, then the error message will tell you what to do.
 
-**#7** Then click on all of the load buttons to load all of the different options from Radarr
+### **#7** Then click on all of the load buttons to load all of the different options from Radarr
 
 ![loadoptions](https://i.imgur.com/9OG0skV.png)
 
 Then select the options that you want
 
-**#8** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+### **#8** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
 ![savechanges](https://i.imgur.com/gkDLNs7.png)
 
