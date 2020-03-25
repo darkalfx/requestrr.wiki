@@ -38,17 +38,17 @@ If not, then the error message will tell you what to do.
 
 ![savechanges](https://i.imgur.com/ERnH7Qf.png)
 
-### **#11** Now click on the Copy Invite Link button
-
-![copyinvitelink](https://i.imgur.com/xLQ99oh.png)
-
-### **#12** Now create a new Discord server that you'll invite the bot to, go on Discord and then do this
+### **#11** Now create a new Discord server that you'll invite the bot to, go on Discord and then do this
 
 ![discordnewserver](https://i.imgur.com/7UDVZDM.png)
 
-### **#13** Once you finish creating the snew server, copy the URL that you got from the "Copy Invite Link" button in your browser's URL bar.
+### **#12** Now click on the Copy Invite Link button
 
-If the "Copy Invite Link" button doesn't work, you can manually make the link yourself:
+![copyinvitelink](https://i.imgur.com/xLQ99oh.png)
+
+### **#13** Copy the URL that you got from the "Copy Invite Link" button in your browser's URL bar.
+
+If the button doesn't work, you can manually make the link yourself:
 https://discordapp.com/oauth2/authorize?&client_id=YOURCLIENTID&scope=bot&permissions=522304
 
 Simply replace **YOURCLIENTID** by the client id we made earlier.
