@@ -49,11 +49,15 @@ https://discordapp.com/oauth2/authorize?&client_id=YOURCLIENTID&scope=bot&permis
 
 Simply replace **YOURCLIENTID** by the client id we made earlier.
 
-### **#13** You'll end up here, simply choose the server in which you want to invite the bot:
+### **#13** Now create a new Discord server that you'll invite the bot to, go on Discord and then do this
+
+![discordnewserver](https://i.imgur.com/7UDVZDM.png)
+
+### **#14** You'll end up here, simply choose the server in which you want to invite the bot:
 
 ![invitebot](https://i.imgur.com/VFl0wva.png)
 
-### **#14** Now that the bot has joined your server, it's time to test the bot.
+### **#15** Now that the bot has joined your server, it's time to test the bot.
 
 Type **!ping** in the chat and the bot should reply **!pong**
 
