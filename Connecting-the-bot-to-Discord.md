@@ -53,7 +53,7 @@ https://discordapp.com/oauth2/authorize?&client_id=YOURCLIENTID&scope=bot&permis
 
 Simply replace **YOURCLIENTID** by the client id we made earlier.
 
-### **#14** You'll end up here, simply choose the server in which you want to invite the bot:
+### **#14** You'll end up here, simply choose the discord server you created earlier to invite the bot into it:
 
 ![invitebot](https://i.imgur.com/VFl0wva.png)
 
