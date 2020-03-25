@@ -53,6 +53,17 @@ https://discordapp.com/oauth2/authorize?&client_id=YOURCLIENTID&scope=bot&permis
 
 Simply replace **YOURCLIENTID** by the client id we made earlier.
 
+If you instead choose to make your own link via the Discord Developer Portal make sure to give the bot the following permissions:
+
+* Read Messages
+* Embed Links
+* Read Message History
+* Use External Emojis
+* Send Messages
+* Manage Messages
+* Mention @everyone
+* Add Reactions
+
 ### **#14** You'll end up here, simply choose the discord server you created earlier to invite the bot into it:
 
 ![invitebot](https://i.imgur.com/VFl0wva.png)
