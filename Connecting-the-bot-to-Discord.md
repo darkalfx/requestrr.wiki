@@ -42,7 +42,7 @@ If not, then the error message will tell you what to do.
 
 ![discordnewserver](https://i.imgur.com/7UDVZDM.png)
 
-### **#12** Now click on the Copy Invite Link button in Requestrr's web portal
+### **#12** Once you finished creating the new Discord server, click on the Copy Invite Link button in Requestrr's web portal
 
 ![copyinvitelink](https://i.imgur.com/xLQ99oh.png)
 
