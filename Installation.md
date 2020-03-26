@@ -75,7 +75,7 @@ Then open the terminal and execute the following commands
     sudo systemctl enable requestrr.service
     sudo systemctl start requestrr.service
 
-To check the status of the service you can use the following commands
+To check the status of the service you can use the following command
 
     sudo systemctl status requestrr.service
 
