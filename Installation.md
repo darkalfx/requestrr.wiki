@@ -26,6 +26,10 @@ Make sure to replace the **path to config** by the path on your computer where y
 
 Then open [http://localhost:4545](http://localhost4545) in your browser to access the web portal.
 
+### For Docker-Compose
+
+A docker-compose file is provided [here](https://github.com/darkalfx/requestrr/blob/master/Requestrr.WebApi/docker-compose.yml), make sure to make sure to replace the **path to config** before running the script.
+
 ### Updating for Docker
 
 To update Requestrr once it's been installed via docker, type in the following commands: (Might need to add _sudo_ for unix based OSes)
