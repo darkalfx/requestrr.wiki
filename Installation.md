@@ -47,6 +47,37 @@ Extract the zip file into your target directory then start the bot using `./Requ
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
 
+### Auto-Start on Linux
+
+Create a new file called **requestrr.service** inside of **/etc/systemd/system** then copy this content inside of the file:
+
+    [Unit]
+    Description=Requestrr Daemon
+    After=syslog.target network.target
+
+    [Service]
+    User=root
+    Group=root
+    Type=simple
+    WorkingDirectory=/opt/Requestrr/requestrr-linux-x64
+    ExecStart=/opt/Requestrr/requestrr-linux-x64/Requestrr.WebApi
+    TimeoutStopSec=20
+    KillMode=process
+    Restart=on-failure
+
+    [Install]
+    WantedBy=multi-user.target
+
+Make sure to change the **/opt/Requestrr/requestrr-linux-x64** to wherever you unzipped the requestrr files.
+
+Then open the terminal and execute the following commands
+
+    sudo systemctl enable requestrr.service
+    sudo systemctl start requestrr.service
+
+To check the status of the service you can use the following commands:
+    sudo systemctl status requestrr.service
+
 ### Updating for Linux
 
 Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
