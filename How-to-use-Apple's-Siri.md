@@ -1,7 +1,7 @@
 # Table of Contents:
 
 - [Creating a Webhook for the channel(s)](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#creating-a-webhook-for-the-channels)
-- [Downloading the Siri Shortcuts](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#creating-a-webhook-for-the-channels)
+- [Downloading the Siri Shortcuts](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#downloading-the-siri-shortcuts)
 - [Configuring the Siri Shortcuts](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#creating-a-webhook-for-the-channels)
 - [Using the Siri shortcuts](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#creating-a-webhook-for-the-channels)
 
