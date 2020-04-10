@@ -71,6 +71,6 @@ Press the Siri button on your device and then either say or type "Download Tv Sh
 
 Then when Siri asks you for the tv show name, say/type the full name of the tv show. 
 
-Then say/select "All Seasons" to download all seasons, "Future Seasons" for future seasons or "Specific Season" for a specific season.
+Then say/select "All Seasons" to download all seasons, "Future Seasons" for future seasons or "One Season" for a specific season.
 
 **I highly recommend always also saying/typing the year that the tv show was released, ex: House 2004, this greatly improves accuracy.**
