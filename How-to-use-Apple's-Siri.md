@@ -18,12 +18,20 @@ Then **after saving** copy the webhook URL
 
 ![copywebhook](https://i.imgur.com/GThSWwt.png)
 
-### Updating for Unraid
-Unraid should automatically detect that updates are available and present you with an update button to click on.
-Some users have reported that sometimes it takes a while for Unraid to realize that's an update, apparently restarting Unraid fixes it.
+### Downloading the Siri Shortcuts
+Now go on your Apple device and make sure that the **Allow Untrusted Shortcuts** settings is enabled
+(This is found in Settings -> Shortcuts)
 
-## Docker
-Make sure that you've installed [docker](https://docs.docker.com/install/) on your computer, then install Requestrr via docker by typing the following command:
+![allowuntrustedshortcuts](https://i.imgur.com/LeBy0qr.png)
+
+Then download and install the following shortcuts:
+
+[Click here to download the tv show Siri Shortcut](https://www.icloud.com/shortcuts/bc6febed7d184c0191e077bf740b3fb3)
+
+[Click here to download the movie Siri Shortcut](https://www.icloud.com/shortcuts/c08e5d16e00d4e4c9a4b87a1983ff8fe)
+
+## Configuring the Siri Shortcuts
+
 
     docker run --name requestrr \
     -p 4545:4545 \
