@@ -3,7 +3,7 @@
 - [Creating a Webhook for the channel(s)](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#creating-a-webhook-for-the-channels)
 - [Downloading the Siri Shortcuts](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#downloading-the-siri-shortcuts)
 - [Configuring the Siri Shortcuts](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#configuring-the-siri-shortcuts)
-- [Using the Siri shortcuts](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#creating-a-webhook-for-the-channels)
+- [Using the Siri shortcuts](https://github.com/darkalfx/requestrr/wiki/How-to-use-Apple's-Siri#using-the-siri-shortcuts)
 
 ## Creating a Webhook for the channel(s)
 Open up Discord and find the server with the channel that you want to send the messages via Siri to, then create a webhook to that channel
