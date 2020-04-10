@@ -53,3 +53,7 @@ In the "Get Content of URL" action, click on "Show More" and go into the "Reques
 **Only change the prefix/command, changing anything else will break the shortcut**
 
 ### Using the Siri shortcuts
+
+### Download Movie
+Press the Siri button on your device and then either say or type "Download Movie"
+Then when Siri asks you for the movie, say/type the full name of the movie. (**I highly recommend always also saying/typing the year that the movie was released, ex: The Matrix 1999, this greatly improves accuracy.**)
