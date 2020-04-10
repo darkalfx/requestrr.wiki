@@ -52,4 +52,4 @@ In the "Get Content of URL" action, click on "Show More" and go into the "Reques
 
 **Only change the prefix/command, changing anything else will break the shortcut**
 
-### For Docker-Compose
+### Using the Siri shortcuts
