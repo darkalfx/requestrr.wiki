@@ -54,6 +54,21 @@ In the "Get Content of URL" action, click on "Show More" and go into the "Reques
 
 ### Using the Siri shortcuts
 
+The first time you run either command, Siri will ask you to confirm that you want it to talk with Discord, simply press Yes/Ok, this will only happen the first time.
+
 ### Download Movie
 Press the Siri button on your device and then either say or type "Download Movie"
-Then when Siri asks you for the movie, say/type the full name of the movie. (**I highly recommend always also saying/typing the year that the movie was released, ex: The Matrix 1999, this greatly improves accuracy.**)
+
+Then when Siri asks you for the movie, say/type the full name of the movie. 
+
+**I highly recommend always also saying/typing the year that the movie was released, ex: The Matrix 1999, this greatly improves accuracy.**
+
+
+### Download Tv Show
+Press the Siri button on your device and then either say or type "Download Tv Show"
+
+Then when Siri asks you for the tv show name, say/type the full name of the tv show. 
+
+Then say/select "All Seasons" to download all seasons, "Future Seasons" for future seasons or "Specific Season" for a specific season.
+
+**I highly recommend always also saying/typing the year that the tv show was released, ex: House 2004, this greatly improves accuracy.**
