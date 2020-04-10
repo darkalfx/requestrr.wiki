@@ -44,6 +44,8 @@ After you're done it should look like this
 
 ![configuredwebhook](https://i.imgur.com/E9ty6JU.jpg)
 
+**You have one URL to configure in the movie shortcut, but three URL to change in the tv show shortcut.**
+
 **If you have changed the command or the command prefix for movie/tv in Discord, you will have to do additional configuration**
 
 In the "Get Content of URL" action, click on "Show More" and go into the "Request Body -> Content" section and change the prefix/command to what you have configured in Discord
