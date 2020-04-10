@@ -32,92 +32,24 @@ Then download and install the following shortcuts:
 
 ## Configuring the Siri Shortcuts
 
+Open the Siri Shortcut application and then click on the three little dots for the shortcut that you want to configure.
 
-    docker run --name requestrr \
-    -p 4545:4545 \
-    -v path to config:/root/config \
-    --restart=unless-stopped \
-    darkalfx/requestrr
+![configureshortcut](https://i.imgur.com/EEPlrmR.jpg)
 
-Make sure to replace the **path to config** by the path on your computer where you wish to store Requestrr's configuration, failure to do this will result in a **loss of all settings** whenever you will update Requestrr.
+Once opened, you'll have to add your discord webhook to the "Get Contents of URL" action 
 
-Then open [http://localhost:4545](http://localhost4545) in your browser to access the web portal.
+![configurewebhook](https://i.imgur.com/uBNFwwr.jpg)
+
+After you're done it should look like this
+
+![configuredwebhook](https://i.imgur.com/E9ty6JU.jpg)
+
+**If you have changed the command or the command prefix for movie/tv in Discord, you will have to do additional configuration**
+
+In the "Get Content of URL" action, click on "Show More" and go into the "Request Body -> Content" section and change the prefix/command to what you have configured in Discord
+
+![configureprefixcommand](https://i.imgur.com/9Xtpeb8.jpg)
+
+**Only change the prefix/command, changing anything else will break the shortcut**
 
 ### For Docker-Compose
-
-A docker-compose file is provided [here](https://github.com/darkalfx/requestrr/blob/master/Requestrr.WebApi/docker-compose.yml), make sure to make sure to replace the **path to config** before running the script.
-
-### Updating for Docker
-
-To update Requestrr once it's been installed via docker, type in the following commands: (Might need to add _sudo_ for unix based OSes)
-
-    docker kill requestrr
-    docker rm requestrr
-    docker pull darkalfx/requestrr
-
-Then run the docker command shown in the docker installation section to re-install Requestrr.
-
-## Linux
-
-Download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases).
-Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
-
-Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
-
-### Auto-Start on Linux
-
-Create a new file called **requestrr.service** inside of **/etc/systemd/system** then copy this content inside of the file:
-
-    [Unit]
-    Description=Requestrr Daemon
-    After=syslog.target network.target
-
-    [Service]
-    User=root
-    Group=root
-    Type=simple
-    WorkingDirectory=/opt/Requestrr/requestrr-linux-x64
-    ExecStart=/opt/Requestrr/requestrr-linux-x64/Requestrr.WebApi
-    TimeoutStopSec=20
-    KillMode=process
-    Restart=on-failure
-
-    [Install]
-    WantedBy=multi-user.target
-
-Make sure to change the **/opt/Requestrr/requestrr-linux-x64** to wherever you unzipped the requestrr files.
-
-Then open the terminal and execute the following commands
-
-    sudo systemctl enable requestrr.service
-    sudo systemctl start requestrr.service
-
-To check the status of the service you can use the following command
-
-    sudo systemctl status requestrr.service
-
-### Updating for Linux
-
-Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
-
-## Windows
-
-Download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases).
-Extract the zip file into your target directory then run Requestrr.WebApi.exe to start the bot.
-
-Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
-
-### Updating for Windows
-
-Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
-
-## macOS
-
-Download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases).
-Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
-
-Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
-
-### Updating for macOS
-
-Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
