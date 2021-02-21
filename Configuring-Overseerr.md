@@ -11,21 +11,21 @@ Overserr can be used as a download client for both Movies and TV Shows.
 
 ![copyoverseerrapikey](https://i.imgur.com/Lk0SoNU.png)
 
-### **#3** Then in Requestrr, paste the api key in the api key field.
+### **#2** Then in Requestrr, paste the api key in the api key field.
 
 ![pasteapikey](https://i.imgur.com/7RSA6Ak.png)
 
-### **#4** Enter the host or IP address for Overserr (without the http://)
+### **#3** Enter the host or IP address for Overserr (without the http://)
 
 ![overseerrhostname](https://i.imgur.com/zvWHad3.png)
 
-### **#5** Now click on the Test Settings button, it should say that everything is good
+### **#4** Now click on the Test Settings button, it should say that everything is good
 
 ![testsettings](https://i.imgur.com/VW3fZbj.png)
 
 If not, then the error message will tell you what to do.
 
-### **#6** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+### **#5** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
 ![savechanges](https://i.imgur.com/gkDLNs7.png)
 
