@@ -39,7 +39,7 @@ Requestrr supports per user permission and roles coming from Overseerr, this mea
 
 Whenever a request is made through the bot and the bot is unable to find a "linked" user, it will then use permissions from the Default Api User configured in Requestrr's web portal.
 
-![defaultapiuser](https://i.imgur.com/pATa339.png)
+![defaultapiuser](https://i.imgur.com/Qd5MpuX.png)
 
 If you don't manually specify a default api user, then the bot will auto-approve all requests.
 
