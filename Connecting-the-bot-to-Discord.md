@@ -20,33 +20,37 @@
 
 ![createbot](https://i.imgur.com/OesI0Kv.png)
 
-### **#7** Now copy the bot token
+### **#7** Enable the following two presence intent settings
+
+![presenceintents](https://i.imgur.com/Pcuz5T9.png)
+
+### **#8** Now copy the bot token
 
 ![copybottoken](https://i.imgur.com/feHdb5f.png)
 
-### **#8** Then paste it in Requestrr here:
+### **#9** Then paste it in Requestrr here:
 
 ![pastebottoken](https://i.imgur.com/2SfYbwz.png)
 
-### **#9** Now click on the Test Settings button, it should say that everything is good
+### **#10** Now click on the Test Settings button, it should say that everything is good
 
 ![testsettings](https://i.imgur.com/JOHNBnx.png)
 
 If not, then the error message will tell you what to do.
 
-### **#10** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+### **#11** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
 ![savechanges](https://i.imgur.com/ERnH7Qf.png)
 
-### **#11** Now create a new Discord server that you'll invite the bot to, go on Discord and then do this
+### **#12** Now create a new Discord server that you'll invite the bot to, go on Discord and then do this
 
 ![discordnewserver](https://i.imgur.com/7UDVZDM.png)
 
-### **#12** Once you finished creating the new Discord server, click on the Copy Invite Link button in Requestrr's web portal
+### **#13** Once you finished creating the new Discord server, click on the Copy Invite Link button in Requestrr's web portal
 
 ![copyinvitelink](https://i.imgur.com/xLQ99oh.png)
 
-### **#13** Copy the URL that you got from the "Copy Invite Link" button in your browser's URL bar.
+### **#14** Copy the URL that you got from the "Copy Invite Link" button in your browser's URL bar.
 
 If the button doesn't work, you can manually make the link yourself:
 https://discordapp.com/oauth2/authorize?&client_id=YOURCLIENTID&scope=bot&permissions=522304
@@ -64,11 +68,11 @@ If you instead choose to make your own link via the Discord Developer Portal mak
     Mention @everyone
     Add Reactions
 
-### **#14** You'll end up here, simply choose the discord server you created earlier to invite the bot into it:
+### **#15** You'll end up here, simply choose the discord server you created earlier to invite the bot into it:
 
 ![invitebot](https://i.imgur.com/VFl0wva.png)
 
-### **#15** Now that the bot has joined your server, it's time to test the bot.
+### **#16** Now that the bot has joined your server, it's time to test the bot.
 
 Type **!ping** in the chat and the bot should reply **!pong**
 
