@@ -2,8 +2,8 @@ Overseerr can be used as a download client for both Movies and TV Shows.
 
 ### Configuring Overseerr
 
-- [Connecting Requestrr to Overseerr](https://github.com/darkalfx/requestrr/wiki/Configuring-Ombi#connecting-requestrr-to-ombi)
-- [Configuring Permissions](https://github.com/darkalfx/requestrr/wiki/Configuring-Ombi#configuring-permissions)
+- [Connecting Requestrr to Overseerr](https://github.com/darkalfx/requestrr/wiki/Configuring-Overseerr#connecting-requestrr-to-ombi)
+- [Configuring Permissions](https://github.com/darkalfx/requestrr/wiki/Configuring-Overseerr#configuring-permissions)
 
 ## Connecting Requestrr to Overseerr
 
