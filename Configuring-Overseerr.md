@@ -33,15 +33,15 @@ That's it, the bot should now be correctly connected to Overseerr!
 
 ## Configuring Permissions
 
-### Default Api User
+### Default Overseerr User ID
 
-Requestrr supports per user permission and roles coming from Overseerr, this means that you can link all of your discord users to Overseerr users in order to manage your quotas/roles/etc in Overseerr, and the bot will respect those settings.
+Requestrr supports per user permission coming from Overseerr, this means that you can link all of your discord users to Overseerr users in order to manage your quotas/permissions/etc in Overseerr, and the bot will respect those settings.
 
-Whenever a request is made through the bot and the bot is unable to find a "linked" user, it will then use permissions from the Default Api User configured in Requestrr's web portal.
+Whenever a request is made through the bot and the bot is unable to find a "linked" user, it will then use permissions from the Default Overseerr User ID configured in Requestrr's web portal.
 
 ![defaultapiuser](https://i.imgur.com/Qd5MpuX.png)
 
-If you don't manually specify a default api user, then the bot will auto-approve all requests.
+If you don't manually specify a default Ooverseerr User ID, then the bot will auto-approve all requests.
 
 ### How to link a discord user to an Overseerr user
 
