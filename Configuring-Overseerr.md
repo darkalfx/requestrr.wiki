@@ -39,9 +39,15 @@ Requestrr supports per user permission coming from Overseerr, this means that yo
 
 Whenever a request is made through the bot and the bot is unable to find a "linked" user, it will then use permissions from the Default Overseerr User ID configured in Requestrr's web portal.
 
+First get the User ID in Overseerr of the user you want to use the permissions from:
+
+![defaultapiuser](https://i.imgur.com/FDOZJds.png)
+
+Then write the user ID in requestrr here:
+
 ![defaultapiuser](https://i.imgur.com/Qd5MpuX.png)
 
-If you don't manually specify a default Ooverseerr User ID, then the bot will auto-approve all requests.
+If you don't manually specify a default Overseerr User ID, then the bot will auto-approve all requests.
 
 ### How to link a discord user to an Overseerr user
 
