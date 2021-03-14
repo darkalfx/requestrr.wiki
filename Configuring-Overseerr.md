@@ -7,25 +7,31 @@ Overseerr can be used as a download client for both Movies and TV Shows.
 
 ## Connecting Requestrr to Overseerr
 
-### **#1** Open Overseerr in your browser, then login and go to Settings and then Overseerr, then copy the API key
+### **#1** Open Overseerr in your browser, then login, go to the Settings page and then make sure CSRF protection is **disabled**
+
+![copyoverseerrcsrf](https://i.imgur.com/Js12SFQ.png)
+
+This setting **must be disabled** for Requestrr to work.
+
+### **#2** Still in Overseerr setting's page, copy the API key
 
 ![copyoverseerrapikey](https://i.imgur.com/Lk0SoNU.png)
 
-### **#2** Then in Requestrr, paste the api key in the api key field.
+### **#3** Then in Requestrr, paste the api key in the api key field.
 
 ![pasteapikey](https://i.imgur.com/7RSA6Ak.png)
 
-### **#3** Enter the host or IP address for Overseerr (without the http://)
+### **#4** Enter the host or IP address for Overseerr (without the http://)
 
 ![overseerrhostname](https://i.imgur.com/zvWHad3.png)
 
-### **#4** Now click on the Test Settings button, it should say that everything is good
+### **#5** Now click on the Test Settings button, it should say that everything is good
 
 ![testsettings](https://i.imgur.com/VW3fZbj.png)
 
 If not, then the error message will tell you what to do.
 
-### **#5** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+### **#6** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
 ![savechanges](https://i.imgur.com/gkDLNs7.png)
 
