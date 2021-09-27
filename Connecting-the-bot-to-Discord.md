@@ -8,7 +8,7 @@
 
 ![newapplication](https://i.imgur.com/teL01H9.png)
 
-### **#4** Now copy the client Id found here:
+### **#4** Now copy the application id found here:
 
 ![clientid](https://i.imgur.com/6ZxrAk8.png)
 
