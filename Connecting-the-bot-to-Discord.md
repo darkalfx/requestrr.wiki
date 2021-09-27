@@ -53,9 +53,9 @@ If not, then the error message will tell you what to do.
 ### **#14** Copy the URL that you got from the "Copy Invite Link" button in your browser's URL bar.
 
 If the button doesn't work, you can manually make the link yourself:
-https://discordapp.com/oauth2/authorize?&client_id=YOURCLIENTID&scope=bot&permissions=522304
+https://discord.com/api/oauth2/authorize?client_id=YOURAPPLICATIONID&permissions=522304&scope=bot%20applications.commands
 
-Simply replace **YOURCLIENTID** by the client id we made earlier.
+Simply replace **YOURAPPLICATIONID** by the application id we made earlier.
 
 If you instead choose to make your own link via the Discord Developer Portal make sure to give the bot the following permissions:
 
