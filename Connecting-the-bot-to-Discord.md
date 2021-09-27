@@ -10,7 +10,7 @@
 
 ### **#4** Now copy the client Id found here:
 
-![clientid](https://i.imgur.com/cOJc3ye.png)
+![clientid](https://i.imgur.com/6ZxrAk8.png)
 
 ### **#5** Then paste it in Requestrr here:
 
