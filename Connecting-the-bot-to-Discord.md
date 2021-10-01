@@ -40,7 +40,7 @@ If not, then the error message will tell you what to do.
 
 ### **#11** Click on the Save Changes button at the bottom of the page to save the work we've done so far
 
-![savechanges](https://i.imgur.com/ERnH7Qf.png)
+![savechanges](https://i.imgur.com/BIu9ThT.png)
 
 ### **#12** Now create a new Discord server that you'll invite the bot to, go on Discord and then do this
 
