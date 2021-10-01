@@ -74,6 +74,6 @@ If you instead choose to make your own link via the Discord Developer Portal mak
 
 ### **#16** Now that the bot has joined your server, it's time to test the bot.
 
-Type **!ping** in the chat and the bot should reply **!pong**
+Type **/** in the chat and you should see a list of commands pop up, select /ping and press enter, and the bot should reply **Pong**
 
 You're now ready to go back to the web portal and do the rest of the configuration in the Tv Shows and Movies pages.
