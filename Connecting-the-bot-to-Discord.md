@@ -14,7 +14,7 @@
 
 ### **#5** Then paste it in Requestrr here:
 
-![copyclientid](https://i.imgur.com/Q3rtU8X.png)
+![copyclientid](https://i.imgur.com/N4gENvf.png)
 
 ### **#6** Now go back in the developer portal and create a bot for the application
 
